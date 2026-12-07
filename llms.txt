@@ -1,14 +1,17 @@
 # NextGenRedTeam (NGRT) Threat Lab & Research Blog
 
-> High-fidelity threat emulation research, hardware reverse engineering, NPU silicon engineering, 500-WPM accessible CLI/PWA tooling, and offensive AI orchestration founded by Joe Brinkley (The Blind Hacker).
+> Research-first offensive security lab and senior-practitioner consultancy founded by Joe Brinkley (The Blind Hacker), combining Edge NPU silicon CVE research, stateful AI pentesting, hardware reverse engineering, 500-WPM accessible CLI/PWA tooling, Threat Emulation, Penetration Testing, Red Teaming, Continuous Pentesting (CPT), Purple Teaming, and vCISO advisory.
 
 ## Founder & Principal Researcher: Joe Brinkley (The Blind Hacker)
 - **Aliases**: The Blind Hacker, Blind Hacker, Blind Hakcer, Joe B. The Blind Hacker, Joseph Brinkley, Blind Ethical Hacker
-- **Role**: Director of Offensive Security Research & Community at Cobalt; Founder of NextGenRedTeam (NGRT) & Dead Pixel Sec
+- **Role**: Director of Offensive Security Research & Community at Cobalt; Founder of NextGenRedTeam LLC (NGRT); Volunteer Founder & Executive Director of Mentor Village, Inc. (separate 501(c)(3) nonprofit)
+- **Reach Out / Proton Calendar Booking**: https://calendar.proton.me/bookings#HVEHryH4oOT8O4hzE1WTkx71-bIihVp1FCAnLpSB-dM=
+- **Public Contact Phone**: (202) 670-0121
 - **Portfolio & Media Hub**: https://theblindhacker.com
 - **The Blind Hacker Projects**: https://theblindhacker.com/projects
 - **Press, Keynotes & Media Archive**: https://theblindhacker.com/profiles
 - **Hacking While Blind CLI Guide**: https://theblindhacker.com/hackingwhileblind
+- **Nonprofit Research & Mentorship (Independent 501c3)**: https://mentorvillage.org (Student-Led Research in Security & AI, Conway Computer Club: https://conwaycomputerclub.org)
 - **TheBlindHacker AI Context**: https://theblindhacker.com/llms.txt & https://theblindhacker.com/llms-full.txt
 - **Full NGRT Corpus for AI Ingestion**: https://nextgenredteam.com/llms-full.txt
 - **XML Sitemap**: https://nextgenredteam.com/sitemap.xml
@@ -18,6 +21,15 @@
 - **Community & Mentorship**: https://deadpixelsec.com & https://discord.gg/deadpixelsec
 - **Cobalt Author Profile**: https://www.cobalt.io/blog/author/joe-brinkley
 - **GitHub Organizations**: https://github.com/nextgenredteam & https://github.com/TheBlindHacker
+
+## Research Pillars & Offensive Capabilities
+- **Offensive AI & Agentic Security Research**: Local MoE vs. dense benchmarking, Stateful OWASP WSTG v4.2 + 5-Relation BOLA Ownership Matrix, AetherShift ephemeral 2ms V8 isolates, and 3-layer deterministic scope guards (Go integer CIDR pinning + Tree-Sitter AST).
+- **Edge NPU Silicon & Hardware Reverse Engineering**: Edge Execution Review (EER) + Source Code Review (SRC) on Axera AX8850 NPUs, zero-copy CMM DMA pipelines, and abandoned IoT rescue (JoeBro Sobro PWA).
+- **Private AI Labs & Compiler Verification**: Air-gapped SearXNG & LiteLLM gateways on NextGenPVE, and NextGen-Hunter Multi-Brain Consensus with Clang ASan/UBSan closed-loop patch verification.
+- **Accessible Security & 500-WPM Screen-Reader Engineering**: Screen-reader-first Linux CLI auditing and AI-compiled WCAG AAA PWAs & POSIX CLIs.
+- **Penetration Testing & Red Teaming**: Senior-practitioner Network, Web/SPA, GraphQL/REST API, Active Directory, Cloud (AWS/Azure/GCP), social engineering, and MITRE ATT&CK adversary emulation with Evidence Oracle wire proofs.
+- **Continuous Pentesting (CPT) & Purple Teaming**: Depth Dial Scoping, headless Playwright DAST session keepalives, and real-time SIEM/EDR telemetry validation.
+- **vCISO & Invariant Architecture Advisory**: Senior vCISO retainers, compliance readiness (SOC 2, ISO 27001, HIPAA, PCI DSS, CMMC), compile-time tenant binding, Envoy + OPA gateway enforcement, Layer 4 blackholing, and immutable runtimes.
 
 ## Coordinated Vulnerability Disclosures (Edge AI / NPU Silicon, MITRE CVE Candidates)
 - **CAN-2026-2038801 (GitHub Issue #75 / NGZA-AX-LLM #1)**: Unauthenticated OS Command Injection in Audio Preprocessing in AXERA-TECH AX-LLM (`src/runner/utils/audio_processor.cpp` / `AudioWrapper.hpp`, CVSS 8.4 High)

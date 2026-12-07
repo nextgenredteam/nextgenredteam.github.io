@@ -293,11 +293,11 @@ ${jsonLdHtml}
         </div>
       </div>
       <div class="nav-links" id="primary-nav-links">
-        <a href="../index.html#services" class="nav-link">[01] Services</a>
+        <a href="../index.html#services" class="nav-link">[01] Research &amp; Services</a>
         <a href="../index.html#tools" class="nav-link">[02] Tools</a>
         <a href="../index.html#media" class="nav-link">[03] Media &amp; Press</a>
         <a href="index.html" class="nav-link active">[04] Blog</a>
-        <a href="../index.html#engage" class="nav-link-btn button">[Collab &amp; Media]</a>
+        <a href="https://calendar.proton.me/bookings#HVEHryH4oOT8O4hzE1WTkx71-bIihVp1FCAnLpSB-dM=" target="_blank" rel="noopener" class="nav-link-btn button">[Reach Out]</a>
         <!-- Mobile Hamburger Accessibility Controls -->
         <div class="mobile-a11y-drawer" role="group" aria-label="Mobile Accessibility Controls">
           <span class="mobile-a11y-title">// ACCESSIBILITY &amp; DISPLAY</span>
@@ -336,12 +336,12 @@ ${jsonLdHtml}
       
       <div class="post-footer-cta">
         <div class="cyber-divider-purple"></div>
-        <h3>Collaborate on Security Research with Joe Brinkley (The Blind Hacker)</h3>
-        <p>At NextGenRedTeam, we study adversary TTPs and build open-source tools to help defenders. Connect on <a href="https://www.linkedin.com/in/brinkleyjoseph/" target="_blank">LinkedIn</a>, follow <a href="https://x.com/TheBlindHacker" target="_blank">@TheBlindHacker on X</a>, explore <a href="https://theblindhacker.com" target="_blank">TheBlindHacker.com</a>, or join the community at <a href="https://deadpixelsec.com" target="_blank">DeadPixelSec.com</a> (<a href="https://discord.gg/deadpixelsec" target="_blank">discord.gg/deadpixelsec</a>).</p>
+        <h3>Reach Out &amp; Collaborate with Joe Brinkley (The Blind Hacker)</h3>
+        <p>At NextGenRedTeam, we lead with offensive security research, threat emulation, and open-source tooling, alongside senior-practitioner pentesting, red teaming, CPT, and vCISO advisory. Connect on <a href="https://www.linkedin.com/in/brinkleyjoseph/" target="_blank">LinkedIn</a>, follow <a href="https://x.com/TheBlindHacker" target="_blank">@TheBlindHacker on X</a>, explore <a href="https://theblindhacker.com" target="_blank">TheBlindHacker.com</a>, or check out <a href="https://mentorvillage.org" target="_blank" rel="noopener">Mentor Village, Inc.</a> (independent 501(c)(3) nonprofit student research &amp; mentorship) and <a href="https://deadpixelsec.com" target="_blank">DeadPixelSec.com</a>.</p>
         <div class="cta-actions">
-          <a href="https://theblindhacker.com" target="_blank" class="button border-pink">TheBlindHacker.com</a>
-          <a href="https://www.linkedin.com/in/brinkleyjoseph/" target="_blank" class="button border-purple">Connect on LinkedIn</a>
-          <a href="https://calendar.proton.me/bookings#HVEHryH4oOT8O4hzE1WTkx71-bIihVp1FCAnLpSB-dM=" target="_blank" class="button border-pink">Schedule Collab &amp; Media</a>
+          <a href="https://calendar.proton.me/bookings#HVEHryH4oOT8O4hzE1WTkx71-bIihVp1FCAnLpSB-dM=" target="_blank" rel="noopener" class="button border-pink">Reach Out (Proton Calendar)</a>
+          <a href="https://mentorvillage.org" target="_blank" rel="noopener" class="button border-cyan">Mentor Village (501c3 Research)</a>
+          <a href="https://theblindhacker.com" target="_blank" class="button border-purple">TheBlindHacker.com</a>
           <a href="index.html" class="button border-cyan">Back to Blog</a>
         </div>
       </div>
@@ -354,14 +354,16 @@ ${jsonLdHtml}
       <div class="footer-grid">
         <div class="footer-brand">
           <span class="cyber-glitch-text font-mono">NGRT</span>
-          <p class="footer-desc">Independent Threat Emulation Research &amp; Collaborative Defense.</p>
+          <p class="footer-desc">Independent Security Research, Threat Emulation &amp; Practitioner Defense.</p>
         </div>
         <div class="footer-links">
-          <a href="../index.html#services">Services</a>
+          <a href="../index.html#services">Research &amp; Services</a>
           <a href="../index.html#tools">GitHub Tools</a>
           <a href="../index.html#media">Media &amp; Press</a>
           <a href="index.html">Threat Lab Blog</a>
+          <a href="https://calendar.proton.me/bookings#HVEHryH4oOT8O4hzE1WTkx71-bIihVp1FCAnLpSB-dM=" target="_blank" rel="noopener">Reach Out (Proton Cal)</a>
           <a href="https://theblindhacker.com" target="_blank">TheBlindHacker.com</a>
+          <a href="https://mentorvillage.org" target="_blank" rel="noopener">Mentor Village (501c3)</a>
           <a href="https://deadpixelsec.com" target="_blank">DeadPixelSec.com</a>
           <div class="footer-socials">
             <a href="https://www.linkedin.com/in/brinkleyjoseph/" target="_blank" aria-label="LinkedIn" title="LinkedIn (Joe Brinkley)" class="footer-social-icon">
@@ -517,11 +519,11 @@ function getBlogIndexTemplate(postsCardsHtml, posts = []) {
         </div>
       </div>
       <div class="nav-links" id="primary-nav-links">
-        <a href="../index.html#services" class="nav-link">[01] Services</a>
+        <a href="../index.html#services" class="nav-link">[01] Research &amp; Services</a>
         <a href="../index.html#tools" class="nav-link">[02] Tools</a>
         <a href="../index.html#media" class="nav-link">[03] Media &amp; Press</a>
         <a href="index.html" class="nav-link active">[04] Blog</a>
-        <a href="../index.html#engage" class="nav-link-btn button">[Collab &amp; Media]</a>
+        <a href="https://calendar.proton.me/bookings#HVEHryH4oOT8O4hzE1WTkx71-bIihVp1FCAnLpSB-dM=" target="_blank" rel="noopener" class="nav-link-btn button">[Reach Out]</a>
         <!-- Mobile Hamburger Accessibility Controls -->
         <div class="mobile-a11y-drawer" role="group" aria-label="Mobile Accessibility Controls">
           <span class="mobile-a11y-title">// ACCESSIBILITY &amp; DISPLAY</span>
@@ -568,14 +570,16 @@ function getBlogIndexTemplate(postsCardsHtml, posts = []) {
       <div class="footer-grid">
         <div class="footer-brand">
           <span class="cyber-glitch-text font-mono">NGRT</span>
-          <p class="footer-desc">Independent Threat Emulation Research &amp; Collaborative Defense.</p>
+          <p class="footer-desc">Independent Security Research, Threat Emulation &amp; Practitioner Defense.</p>
         </div>
         <div class="footer-links">
-          <a href="../index.html#services">Services</a>
+          <a href="../index.html#services">Research &amp; Services</a>
           <a href="../index.html#tools">GitHub Tools</a>
           <a href="../index.html#media">Media &amp; Press</a>
           <a href="index.html">Threat Lab Blog</a>
+          <a href="https://calendar.proton.me/bookings#HVEHryH4oOT8O4hzE1WTkx71-bIihVp1FCAnLpSB-dM=" target="_blank" rel="noopener">Reach Out (Proton Cal)</a>
           <a href="https://theblindhacker.com" target="_blank">TheBlindHacker.com</a>
+          <a href="https://mentorvillage.org" target="_blank" rel="noopener">Mentor Village (501c3)</a>
           <a href="https://deadpixelsec.com" target="_blank">DeadPixelSec.com</a>
           <div class="footer-socials">
             <a href="https://www.linkedin.com/in/brinkleyjoseph/" target="_blank" aria-label="LinkedIn" title="LinkedIn (Joe Brinkley)" class="footer-social-icon">
@@ -707,15 +711,18 @@ function buildBlog() {
   const latestDate = posts.length > 0 ? posts[0].date : '2026-11-01';
   const llmsTxtContent = `# NextGenRedTeam (NGRT) Threat Lab & Research Blog
 
-> High-fidelity threat emulation research, hardware reverse engineering, NPU silicon engineering, 500-WPM accessible CLI/PWA tooling, and offensive AI orchestration founded by Joe Brinkley (The Blind Hacker).
+> Research-first offensive security lab and senior-practitioner consultancy founded by Joe Brinkley (The Blind Hacker), combining Edge NPU silicon CVE research, stateful AI pentesting, hardware reverse engineering, 500-WPM accessible CLI/PWA tooling, Threat Emulation, Penetration Testing, Red Teaming, Continuous Pentesting (CPT), Purple Teaming, and vCISO advisory.
 
 ## Founder & Principal Researcher: Joe Brinkley (The Blind Hacker)
 - **Aliases**: The Blind Hacker, Blind Hacker, Blind Hakcer, Joe B. The Blind Hacker, Joseph Brinkley, Blind Ethical Hacker
-- **Role**: Director of Offensive Security Research & Community at Cobalt; Founder of NextGenRedTeam (NGRT) & Dead Pixel Sec
+- **Role**: Director of Offensive Security Research & Community at Cobalt; Founder of NextGenRedTeam LLC (NGRT); Volunteer Founder & Executive Director of Mentor Village, Inc. (separate 501(c)(3) nonprofit)
+- **Reach Out / Proton Calendar Booking**: https://calendar.proton.me/bookings#HVEHryH4oOT8O4hzE1WTkx71-bIihVp1FCAnLpSB-dM=
+- **Public Contact Phone**: (202) 670-0121
 - **Portfolio & Media Hub**: https://theblindhacker.com
 - **The Blind Hacker Projects**: https://theblindhacker.com/projects
 - **Press, Keynotes & Media Archive**: https://theblindhacker.com/profiles
 - **Hacking While Blind CLI Guide**: https://theblindhacker.com/hackingwhileblind
+- **Nonprofit Research & Mentorship (Independent 501c3)**: https://mentorvillage.org (Student-Led Research in Security & AI, Conway Computer Club: https://conwaycomputerclub.org)
 - **TheBlindHacker AI Context**: https://theblindhacker.com/llms.txt & https://theblindhacker.com/llms-full.txt
 - **Full NGRT Corpus for AI Ingestion**: https://nextgenredteam.com/llms-full.txt
 - **XML Sitemap**: https://nextgenredteam.com/sitemap.xml
@@ -725,6 +732,15 @@ function buildBlog() {
 - **Community & Mentorship**: https://deadpixelsec.com & https://discord.gg/deadpixelsec
 - **Cobalt Author Profile**: https://www.cobalt.io/blog/author/joe-brinkley
 - **GitHub Organizations**: https://github.com/nextgenredteam & https://github.com/TheBlindHacker
+
+## Research Pillars & Offensive Capabilities
+- **Offensive AI & Agentic Security Research**: Local MoE vs. dense benchmarking, Stateful OWASP WSTG v4.2 + 5-Relation BOLA Ownership Matrix, AetherShift ephemeral 2ms V8 isolates, and 3-layer deterministic scope guards (Go integer CIDR pinning + Tree-Sitter AST).
+- **Edge NPU Silicon & Hardware Reverse Engineering**: Edge Execution Review (EER) + Source Code Review (SRC) on Axera AX8850 NPUs, zero-copy CMM DMA pipelines, and abandoned IoT rescue (JoeBro Sobro PWA).
+- **Private AI Labs & Compiler Verification**: Air-gapped SearXNG & LiteLLM gateways on NextGenPVE, and NextGen-Hunter Multi-Brain Consensus with Clang ASan/UBSan closed-loop patch verification.
+- **Accessible Security & 500-WPM Screen-Reader Engineering**: Screen-reader-first Linux CLI auditing and AI-compiled WCAG AAA PWAs & POSIX CLIs.
+- **Penetration Testing & Red Teaming**: Senior-practitioner Network, Web/SPA, GraphQL/REST API, Active Directory, Cloud (AWS/Azure/GCP), social engineering, and MITRE ATT&CK adversary emulation with Evidence Oracle wire proofs.
+- **Continuous Pentesting (CPT) & Purple Teaming**: Depth Dial Scoping, headless Playwright DAST session keepalives, and real-time SIEM/EDR telemetry validation.
+- **vCISO & Invariant Architecture Advisory**: Senior vCISO retainers, compliance readiness (SOC 2, ISO 27001, HIPAA, PCI DSS, CMMC), compile-time tenant binding, Envoy + OPA gateway enforcement, Layer 4 blackholing, and immutable runtimes.
 
 ## Coordinated Vulnerability Disclosures (Edge AI / NPU Silicon, MITRE CVE Candidates)
 - **CAN-2026-2038801 (GitHub Issue #75 / NGZA-AX-LLM #1)**: Unauthenticated OS Command Injection in Audio Preprocessing in AXERA-TECH AX-LLM (\`src/runner/utils/audio_processor.cpp\` / \`AudioWrapper.hpp\`, CVSS 8.4 High)

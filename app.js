@@ -49,37 +49,28 @@ document.addEventListener('DOMContentLoaded', () => {
   if (terminalBody) {
     const scanLines = [
       { text: 'ngrt --engage --target nextgenredteam.com', type: 'command' },
-      { text: '[*] Initializing NextGenRedTeam Emulation Framework v3.0...', type: 'info' },
-      { text: '[+] Loading modules: [ThreatEmulation] [PurpleTeaming] [Research]', type: 'success' },
-      { text: '[+] Threat Simulation Node: ACTIVE', type: 'success' },
-      { text: '[*] Checking external perimeter for security controls...', type: 'info' },
-      { text: '[+] Discovery: 80/tcp, 443/tcp, 22/tcp [Filtered]', type: 'success' },
-      { text: '[+] Analyzing threat intelligence vectors...', type: 'info' },
-      { text: '[!] DISCOVERED: Radxa AI Core AX-M1 NPU (LAMBERT AX8850)', type: 'warning' },
-      { text: '[*] Compiling native axllm zero-copy server from source...', type: 'info' },
-      { text: '[*] Flushing NPU PCIe driver and clearing Continuous Memory (CMM)...', type: 'info' },
-      { text: '[+] Booting Qwen 1.7B NPU model via native axllm service (Port 8000)...', type: 'success' },
-      { text: '[+] NPU Inference stream: ONLINE [Latency: 0.28s]', type: 'success' },
-      { text: '[*] Initializing telemetry validation checks...', type: 'info' },
-      { text: 'trigger_4625_windows_amd64.exe -t 192.168.1.100 -u Administrator -c 2', type: 'command' },
+      { text: '[*] Initializing NextGenRedTeam Research & Emulation Framework v4.0...', type: 'info' },
+      { text: '[+] Loading modules: [OffsecAI] [EdgeNPU] [ThreatEmulation] [CPT] [vCISO]', type: 'success' },
+      { text: '[+] Threat Simulation & Research Node: ACTIVE (NextGenPVE / LXC 211)', type: 'success' },
+      { text: '[*] Running 3-Layer Scope Gate (Go CIDR Pinning + Proxy + Tree-Sitter AST)...', type: 'info' },
+      { text: '[+] Scope Verified: 0 canary touches | Stateful OWASP WSTG v4.2 ready', type: 'success' },
+      { text: '[!] DISCOVERED: Radxa AI Core AX-M1 NPU (Axera AX8850 // 24 TOPS)', type: 'warning' },
+      { text: '[*] Running NextGen-Hunter Multi-Brain Quorum + Clang ASan/UBSan verifier...', type: 'info' },
+      { text: '[+] ASan/UBSan Exit 0: 7 AX-LLM flaws cataloged (CAN-2026-2038776..2038802)', type: 'success' },
+      { text: '[*] Spawning AetherShift Ephemeral V8 Isolates (<2ms boot, <8MB RAM)...', type: 'info' },
+      { text: '[+] Evidence Oracle: SHA-256 wire proof + Playwright session keepalive ONLINE', type: 'success' },
+      { text: 'trigger_4625_windows_amd64.exe -t 198.51.100.10 -u Administrator -c 2', type: 'command' },
       { text: 'Starting Event ID 4625 Emulation Loop (Go)', type: 'info' },
-      { text: 'Targets  : 192.168.1.100 | Domain: WORKGROUP | Username: Administrator', type: 'info' },
-      { text: '[Attempt #1] Sending failed SMB authentication to 192.168.1.100...', type: 'info' },
+      { text: 'Targets  : 198.51.100.10 | Domain: WORKGROUP | Username: Administrator', type: 'info' },
+      { text: '[Attempt #1] Sending failed SMB authentication to 198.51.100.10...', type: 'info' },
       { text: '  [SUCCESS] Triggered Logon Failure status (Event ID 4625 generated on target).', type: 'success' },
-      { text: '[Attempt #2] Sending failed SMB authentication to 192.168.1.100...', type: 'info' },
-      { text: '  [SUCCESS] Triggered Logon Failure status (Event ID 4625 generated on target).', type: 'success' },
-      { text: './trigger_ssh_failure_linux_amd64 -t 192.168.1.50 -u root -c 2', type: 'command' },
+      { text: './trigger_ssh_failure_linux_amd64 -t 198.51.100.50 -u root -c 2', type: 'command' },
       { text: 'Starting SSH Logon Failure Emulation Loop (Go)', type: 'info' },
-      { text: 'Targets  : 192.168.1.50 | Port: 22 | Username: root | Auth Mode: password', type: 'info' },
-      { text: '[Attempt #1] Sending failed SSH authentication to 192.168.1.50:22...', type: 'info' },
+      { text: 'Targets  : 198.51.100.50 | Port: 22 | Username: root | Auth Mode: password', type: 'info' },
+      { text: '[Attempt #1] Sending failed SSH authentication to 198.51.100.50:22...', type: 'info' },
       { text: '  [SUCCESS] Triggered SSH Logon Failure status (auth failure log generated on target).', type: 'success' },
-      { text: '[Attempt #2] Sending failed SSH authentication to 192.168.1.50:22...', type: 'info' },
-      { text: '  [SUCCESS] Triggered SSH Logon Failure status (auth failure log generated on target).', type: 'success' },
-      { text: '[*] Spawning Swarm-AI agent worker nodes...', type: 'info' },
-      { text: '[+] Allocating micro-containers: [Worker-A01] [Worker-A05]', type: 'success' },
-      { text: '[+] Connected to Central SQL Intelligence Database', type: 'success' },
       { text: '[*] Smart Table reverse-engineering bypass: ACTIVE (JoeBro PWA)', type: 'info' },
-      { text: 'ngrt --status // ENGAGED & SECURE', type: 'command' }
+      { text: 'ngrt --status // RESEARCH-FIRST & HUMAN-IN-THE-LOOP READY', type: 'command' }
     ];
 
     let lineIndex = 0;
@@ -150,8 +141,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const closeModalBtn = document.getElementById('modal-close');
   
   // Obfuscated contact data — char-code shift encoding (+5)
-  const encodedPhone = '7572;<52567 6'; // GV display number
-  const encodedWaPhone = '<5828:<288==';  // Carrier number for WhatsApp/Signal
+  const encodedPhone = '7572;<525676'; // Public website phone (202-670-0121)
+  const encodedWaPhone = '7572;<525676'; // Public routing phone (202-670-0121)
   const encodedEmail = 'Otj3Gwnspqj~Esj}yljswjiyjfr3htr';
 
   const decrypt = (str, shift = 5) => {
@@ -171,19 +162,19 @@ document.addEventListener('DOMContentLoaded', () => {
       const emailVal = document.getElementById('modal-email-val');
       const phoneVal = document.getElementById('modal-phone-val');
       const emailLink = document.getElementById('modal-email-link');
+      const phoneLink = document.getElementById('modal-phone-link');
       const signalLink = document.getElementById('modal-signal-link');
       const whatsappLink = document.getElementById('modal-whatsapp-link');
 
       if (emailVal) emailVal.innerText = emailDecrypted;
-      if (phoneVal) phoneVal.innerText = decrypt(encodedPhone);
+      if (phoneVal) phoneVal.innerText = phoneDecrypted;
 
       // Set hyperlinks
       if (emailLink) emailLink.href = `mailto:${emailDecrypted}`;
-
-      // WhatsApp & Signal require a real carrier number (not GV)
-      const waNumber = decrypt(encodedWaPhone).replace(/[^0-9]/g, '');
-      if (whatsappLink) whatsappLink.href = `https://wa.me/1${waNumber}`;
-      if (signalLink) signalLink.href = `https://signal.me/#p/+1${waNumber}`;
+      const cleanNumber = decrypt(encodedWaPhone).replace(/[^0-9]/g, '');
+      if (phoneLink) phoneLink.href = `tel:+1${cleanNumber}`;
+      if (whatsappLink) whatsappLink.href = `https://wa.me/1${cleanNumber}`;
+      if (signalLink) signalLink.href = `https://signal.me/#p/+1${cleanNumber}`;
 
       contactModal.classList.add('active');
     };
